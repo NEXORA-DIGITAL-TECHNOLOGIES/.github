@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/branding/nexora-banner.png" width="100%" alt="NEXORA DIGITAL TECHNOLOGIES Banner">
+</p>
 # NEXORA DIGITAL TECHNOLOGIES
 
 ### Building the Future of Digital Technology.
